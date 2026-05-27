@@ -1,0 +1,615 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background: #f3f4f7;
+    padding: 30px;
+}
+.container{
+    height: 70vh;
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+thead{
+    width: 100%;
+    background: linear-gradient(to right,#2451b9,#2647b7);
+    color: white;
+}
+.col{
+    background:linear-gradient(to right,#4675CF,#315FAA);
+}
+thead th{
+    padding: 10px;
+    border-right: 1px solid rgba(255,255,255,0.15);
+    align-items: center;
+}
+tbody td{
+    padding: 10px;
+}
+.ordi i, .refri i{
+    color: #2ABBE7;
+}
+.smart i{
+    color: #3674BD;
+}
+.clim i{
+    color: #15f06d;
+}
+.casque i{
+    color: yellow;
+}
+.color{
+    border-bottom: 1px solid #e9edf2;
+}
+.electro{
+    background: #EDF2F6;
+}
+.color{
+    background: #FFFFFF;
+}
+.green{
+    color: #15f06d;
+}
+.red{
+    color: red;
+}
+.green, .red{
+    text-align: center;
+}
+.text{
+    text-align: center;
+}
+.vert{
+    background: #15f06d;
+}
+.jaune{
+   background: yellow;
+   color: yellow;
+}
+.rouge{
+    background: red;
+}
+.po{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.pourcent{
+    width: 130px;
+    height: 10px;
+    background: #e9edf2;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 6px;
+    display: flex;
+}
+.blue1{
+    width: 100px;
+    height: 30px;
+    border-radius: 5px;
+    overflow: hidden;
+    margin: 5px 0px 0px 60px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: linear-gradient(to right, #2451b9,#e9edf2,#2451b9,#e9edf2,#2451b9,#e9edf2,#2451b9,#2451b9,#2451b9);
+}
+.stock1{
+    padding: 5px;
+    box-shadow: 0px 0px 2px #15f06d;
+    text-align: center;
+    width: 60%;
+    display: flex;
+    justify-content: center;
+    margin-left: 30px;
+    border-radius: 40PX;
+    background: #b1f5cc;
+    color: #365844;
+}
+.stockop{
+    padding: 5px;
+    box-shadow: 0px 0px 2px #BAE0F7;
+    text-align: center;
+    width: 60%;
+    display: flex;
+    justify-content: center;
+    margin-left: 30px;
+    border-radius: 40PX;
+    background: #BAE0F7;
+    color:#303c45;
+}
+.stockfaible{
+    padding: 5px;
+    box-shadow: 0px 0px 2px #FED6D7;
+    text-align: center;
+    width: 60%;
+    display: flex;
+    justify-content: center;
+    margin-left: 30px;
+    border-radius: 40PX;
+    background:#FED6D7;
+    color:#3f2e2e;
+}
+.but{
+    display: flex;
+    justify-content: center;
+    border: none;
+    gap: 10px;
+}
+.but button{
+    border: none;
+    padding: 5px;
+    border-radius: 5px;
+}
+/* ==================== RESPONSIVITÉ ==================== */
+
+/* Très petits mobiles (moins de 480px) */
+@media (max-width: 480px) {
+    body {
+        padding: 10px;
+    }
+    
+    .container {
+        height: auto;
+        overflow-x: auto;
+    }
+    
+    table {
+        min-width: 600px;
+        font-size: 11px;
+    }
+    
+    thead th {
+        padding: 8px 5px;
+        font-size: 10px;
+    }
+    
+    tbody td {
+        padding: 8px 5px;
+    }
+    
+    .electro td {
+        font-size: 11px;
+        padding: 8px 5px;
+    }
+    
+    .electro i {
+        font-size: 12px;
+        margin-right: 5px;
+    }
+    
+    .pourcent {
+        width: 80px;
+        height: 6px;
+    }
+    
+    .po span {
+        font-size: 9px;
+    }
+    
+    .blue1 {
+        width: 60px;
+        height: 20px;
+        margin-left: 0;
+    }
+    
+    .stock1, .stockop, .stockfaible {
+        width: 100%;
+        margin-left: 0;
+        padding: 3px 5px;
+        font-size: 9px;
+        white-space: nowrap;
+    }
+    
+    .stock1 i, .stockop i, .stockfaible i {
+        font-size: 10px;
+        margin-right: 3px;
+    }
+    
+    .but {
+        gap: 5px;
+    }
+    
+    .but button {
+        padding: 4px 6px;
+    }
+    
+    .but button i {
+        font-size: 10px;
+    }
+    
+    .green, .red {
+        font-size: 10px;
+    }
+    
+    .green i, .red i {
+        font-size: 8px;
+    }
+    
+    .text {
+        font-size: 10px;
+    }
+    
+    td i:first-child {
+        font-size: 12px;
+        margin-right: 5px;
+    }
+}
+
+/* Mobiles moyens (481px à 768px) */
+@media (min-width: 481px) and (max-width: 768px) {
+    body {
+        padding: 15px;
+    }
+    
+    .container {
+        height: auto;
+        overflow-x: auto;
+    }
+    
+    table {
+        min-width: 700px;
+        font-size: 12px;
+    }
+    
+    thead th {
+        padding: 10px 8px;
+        font-size: 11px;
+    }
+    
+    tbody td {
+        padding: 10px 8px;
+    }
+    
+    .electro td {
+        font-size: 12px;
+    }
+    
+    .pourcent {
+        width: 100px;
+        height: 7px;
+    }
+    
+    .blue1 {
+        width: 80px;
+        height: 25px;
+        margin-left: 0;
+    }
+    
+    .stock1, .stockop, .stockfaible {
+        width: 90%;
+        margin-left: 0;
+        font-size: 10px;
+    }
+    
+    .but button {
+        padding: 4px 8px;
+    }
+}
+
+/* Tablettes (769px à 1024px) */
+@media (min-width: 769px) and (max-width: 1024px) {
+    body {
+        padding: 20px;
+    }
+    
+    .container {
+        height: auto;
+        overflow-x: auto;
+    }
+    
+    table {
+        min-width: 800px;
+    }
+    
+    thead th {
+        padding: 12px 10px;
+        font-size: 12px;
+    }
+    
+    .pourcent {
+        width: 110px;
+    }
+    
+    .blue1 {
+        margin-left: 20px;
+    }
+    
+    .stock1, .stockop, .stockfaible {
+        width: 80%;
+        margin-left: 10px;
+    }
+}
+
+/* Petits écrans desktop (1025px à 1200px) */
+@media (min-width: 1025px) and (max-width: 1200px) {
+    table {
+        font-size: 13px;
+    }
+    
+    .pourcent {
+        width: 120px;
+    }
+    
+    .blue1 {
+        margin-left: 40px;
+    }
+    
+    .stock1, .stockop, .stockfaible {
+        width: 70%;
+        margin-left: 20px;
+    }
+}
+
+/* Très grands écrans (plus de 1200px) */
+@media (min-width: 1201px) {
+    .container {
+        height: 70vh;
+        max-width: 1400px;
+        margin: 0 auto;
+    }
+    
+    table {
+        font-size: 14px;
+    }
+    
+    thead th {
+        padding: 14px 12px;
+    }
+    
+    .pourcent {
+        width: 130px;
+    }
+}
+
+/* Orientation paysage sur mobile */
+@media (max-width: 768px) and (orientation: landscape) {
+    body {
+        padding: 10px;
+    }
+    
+    .container {
+        overflow-x: auto;
+    }
+    
+    table {
+        min-width: 750px;
+        font-size: 11px;
+    }
+    
+    .electro td {
+        font-size: 11px;
+        padding: 6px 8px;
+    }
+    
+    .stock1, .stockop, .stockfaible {
+        white-space: nowrap;
+        font-size: 9px;
+    }
+    
+    .blue1 {
+        margin-left: 0;
+    }
+}
+
+/* Écrans très petits (moins de 360px) */
+@media (max-width: 360px) {
+    body {
+        padding: 5px;
+    }
+    
+    table {
+        min-width: 550px;
+        font-size: 10px;
+    }
+    
+    thead th {
+        padding: 6px 4px;
+        font-size: 9px;
+    }
+    
+    tbody td {
+        padding: 6px 4px;
+    }
+    
+    .electro td {
+        font-size: 9px;
+        padding: 6px 4px;
+    }
+    
+    .electro i {
+        font-size: 10px;
+    }
+    
+    .pourcent {
+        width: 60px;
+        height: 5px;
+    }
+    
+    .po span {
+        font-size: 8px;
+    }
+    
+    .blue1 {
+        width: 50px;
+        height: 18px;
+    }
+    
+    .stock1, .stockop, .stockfaible {
+        font-size: 8px;
+        padding: 2px 4px;
+    }
+    
+    .stock1 i, .stockop i, .stockfaible i {
+        font-size: 8px;
+    }
+    
+    .but button {
+        padding: 3px 5px;
+    }
+    
+    .but button i {
+        font-size: 9px;
+    }
+    
+    .green, .red {
+        font-size: 9px;
+    }
+}
+
+/* Support pour écrans pliables (Galaxy Fold etc.) */
+@media (max-width: 280px) {
+    body {
+        padding: 3px;
+    }
+    
+    table {
+        min-width: 500px;
+        font-size: 9px;
+    }
+    
+    thead th {
+        padding: 4px 3px;
+        font-size: 8px;
+    }
+    
+    tbody td {
+        padding: 4px 3px;
+    }
+    
+    .electro td {
+        font-size: 8px;
+        padding: 5px 3px;
+    }
+    
+    .electro i {
+        font-size: 9px;
+    }
+    
+    .pourcent {
+        width: 50px;
+        height: 4px;
+    }
+    
+    .po span {
+        font-size: 7px;
+    }
+    
+    .blue1 {
+        width: 40px;
+        height: 15px;
+    }
+    
+    .stock1, .stockop, .stockfaible {
+        font-size: 7px;
+        padding: 2px 3px;
+    }
+    
+    .but button {
+        padding: 2px 4px;
+    }
+}
+
+/* Ajustement pour les écrans de bureau standard */
+@media (min-width: 1280px) and (max-width: 1440px) {
+    .container {
+        height: 60vh;
+    }
+}
+
+/* Écrans très larges (4K) */
+@media (min-width: 2560px) {
+    body {
+        padding: 60px;
+    }
+    
+    .container {
+        height: 50vh;
+        max-width: 2000px;
+        margin: 0 auto;
+    }
+    
+    table {
+        font-size: 18px;
+    }
+    
+    thead th {
+        padding: 20px 18px;
+        font-size: 16px;
+    }
+    
+    tbody td {
+        padding: 18px 15px;
+    }
+    
+    .electro td {
+        font-size: 16px;
+        padding: 15px;
+    }
+    
+    .electro i {
+        font-size: 20px;
+        margin-right: 10px;
+    }
+    
+    .pourcent {
+        width: 180px;
+        height: 12px;
+    }
+    
+    .po span {
+        font-size: 14px;
+    }
+    
+    .blue1 {
+        width: 130px;
+        height: 35px;
+    }
+    
+    .stock1, .stockop, .stockfaible {
+        font-size: 14px;
+        padding: 8px;
+        width: 70%;
+    }
+    
+    .but button {
+        padding: 8px 12px;
+    }
+    
+    .but button i {
+        font-size: 16px;
+    }
+}
+
+/* Ajout d'un scroll horizontal fluide pour tous les écrans */
+@media (max-width: 1024px) {
+    .container {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+    
+    table {
+        width: 100%;
+        min-width: 700px;
+    }
+}
+
+/* Amélioration de l'affichage des cellules sur petits écrans */
+@media (max-width: 768px) {
+    td i:first-child {
+        display: inline-block;
+        min-width: 20px;
+    }
+    
+    .smart, .ordi, .refri, .clim, .casque {
+        white-space: nowrap;
+    }
+    
+    .green, .red {
+        white-space: nowrap;
+    }
+}
